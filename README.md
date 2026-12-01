@@ -35,7 +35,15 @@ Topics Covered
 - Prime
 
 5. Arrays
--
+- Average
+- Largest
+- Linear Search
+- Odd or Even
+- Reverse
+- Second Largest element
+- Smallest
+- Sum of elements
+
 Technologies Used
 - Java
 - IntelliJ IDEA
