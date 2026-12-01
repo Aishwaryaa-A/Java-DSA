@@ -1,4 +1,4 @@
-Java DSA Journey 
+Java DSA Journey
 
 Welcome to my Java DSA learning journey!
 
@@ -6,7 +6,7 @@ I'm learning Data Structures and Algorithms using Java and documenting my progre
 
 Topics Covered
 
-01. patterns
+1. Patterns
 - Star Triangle
 - Number Triangle
 - Inverted Triangle
@@ -15,6 +15,20 @@ Topics Covered
 - Full Pyramid
 - Full Inverted Pyramid
 
+2. Java Fundamentals
+- If-Else Statements
+- Switch Statements
+- For Loops
+- While Loops
+
+3. Basic Problem Solving
+- Even or Odd
+- Largest of Three Numbers
+- Simple Calculator
+- Sum of Digits
+- Reverse a Number
+- Prime Number
+
 Technologies Used
 - Java
 - IntelliJ IDEA
@@ -22,6 +36,6 @@ Technologies Used
 - GitHub
 
 Goal
-To strengthen my problem-solving skills and build a strong foundation in Data Structures and Algorithms.
+To strengthen my programming and problem-solving skills and build a strong foundation in Data Structures and Algorithms.
 
 More programs and topics will be added as I progress!
