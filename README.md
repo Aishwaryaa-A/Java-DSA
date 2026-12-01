@@ -29,6 +29,13 @@ Topics Covered
 - Reverse a Number
 - Prime Number
 
+4. Methods
+- Sum of numbers
+- Largest
+- Prime
+
+5. Arrays
+-
 Technologies Used
 - Java
 - IntelliJ IDEA
